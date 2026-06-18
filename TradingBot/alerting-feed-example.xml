@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>TestFeed</title>
+    <link>https://example.test</link>
+    <description>Combined synthetic feed for advisory testing</description>
+    <item>
+      <title>Binance restricts services for Russian residents amid new EU sanctions package</title>
+      <description>Exchange cites compliance with 14th sanctions package; affected users have 30 days to withdraw.</description>
+      <link>https://www.coindesk.com/policy/2026/06/18/binance-russia-restrictions</link>
+      <pubDate>Wed, 18 Jun 2026 09:14:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Bitcoin slips 3% as Fed signals one more hike this year</title>
+      <description>Macro pressure weighs on risk assets after hawkish FOMC minutes.</description>
+      <link>https://cointelegraph.com/news/btc-fed-hike-2026</link>
+      <pubDate>Wed, 18 Jun 2026 06:42:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Curve Finance reports $180M exploit in stablecoin pool</title>
+      <description>Attacker drained 3pool variant; team has paused contracts and is tracing funds.</description>
+      <link>https://decrypt.co/2026/06/18/curve-180m-exploit</link>
+      <pubDate>Wed, 18 Jun 2026 11:08:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
